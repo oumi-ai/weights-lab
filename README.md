@@ -107,6 +107,10 @@ From a source checkout, run the first two with `uv run python -m examples.NAME -
   tiny public GPT-2 through the CLI.
 - `examples/parity.py` checks GPT-2 generation and continuation scores against
   Hugging Face's own GPT-2 integration test.
+- [`examples/unattended_loop/`](examples/unattended_loop/README.md) runs record, diagnose,
+  edit and measure with no one watching. A proposer sees only dev rows and saves an edit
+  bundle, a gate scores the base and edited models in fresh sessions and decides, and the
+  held-out rows run once. It fixes a small chat model that writes code when it shouldn't.
 - `examples/replay_qwen_edit.py` reapplies the released
   [weight-space programming edit](https://rikiyat.github.io/blog/weight-space-programming/)
   of Qwen3.5-0.8B with `lab.swap`; see its docstring to run it.

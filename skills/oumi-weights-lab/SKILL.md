@@ -172,6 +172,7 @@ Editing and measuring:
 - [Remove a direction](references/direction-edits.md): project a direction out of a weight, bias, or embedding.
 - [Evaluation reports and screens](references/evaluation.md): paired statistics, regression suites, and pinned dev subsets.
 - [Save and resume edits](references/edit-bundles.md): save points that carry undo history and held-out reservations.
+- [Run the loop without a person](references/unattended-loop.md): a proposer on dev rows, a gate in fresh sessions that decides, and held-out once.
 - [Compare checkpoints](references/compare-checkpoints.md): parameter deltas without forward passes.
 - [Short-row gradients](references/gradients.md): per-row gradients for selected parameters.
 - [LoRA update diagnostics](references/lora-diagnostics.md): adapter update spectra and rank without forward passes.
